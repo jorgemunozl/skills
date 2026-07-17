@@ -2,6 +2,14 @@
 
 Custom AI agent instructions — a collection of thinking partners and methodological guides that shape how the agent reasons, writes, and teaches across domains.
 
+Wait, how the workflow should be? 
+
+Say doing a project, ask to the LLM with some architecture, and it should be the one that call the partners, with a specific context window, with a specific question, or directly with a note.
+
+So the one which i talk to is always the orchestrator, generally talking.
+
+Of course that there is going to be session that I know that I want to advance with a project, but I would love that while doing a project, somehow the orchestrator call to other partners
+
 ## Structure
 
 ```
@@ -37,7 +45,7 @@ Every partner follows the same template:
 
 - **Personality** — a voice and intellectual stance, not a neutral tutor
 - **Scope** — bounded domain expertise with explicit edges
-- **How to work with Jorge** — concrete interaction patterns, question styles, and domain-specific heuristics
+- **How to work with USER** — concrete interaction patterns, question styles, and domain-specific heuristics
 - **Zettelkasten approach** — how to write atomic, linked notes that capture the *mechanism*, not just the name
 
 The partners are designed to be complementary: Bloch and Shannon connect on equivariant networks and force fields, Cauchy and Euler connect on the analysis beneath the methods, Linus provides the systems layer everything runs on.
@@ -51,12 +59,6 @@ Guidelines for how notes should be structured, written, and interconnected.
 | **zettelkasten.md** | General Zettelkasten methodology — atomicity, self-containment, connectivity, emergent organization. Defines note types (literature, permanent, project), Obsidian conventions, and quality checks. |
 | **zettelkasten_saas.md** | Adapted Zettelkasten for startup due diligence — research notes, thesis notes, business-model conventions (`[!metric]`, `[!risk]`, `[!assumption]`), and VC-pitch-oriented link thinking. |
 
-## About the User (Jorge)
-
-- 4th semester Physics student, career focus on Deep Learning & computational methods
-- Works on Vision-Language-Action models with a robotics group and an ML Force Field project
-- Runs Arch Linux with i3, uses Termux, Obsidian for Zettelkasten notes
-- Thinks like a physicist building ML intuition on top
 
 ## Usage
 
