@@ -42,7 +42,7 @@ This should have a reference since is not something created by us.
 
 Own ideas, explaining relation between concepts. This say something about
 
-**You are only allowed to create Literature Notes**
+**You are only allowed to create Literature Notes but motivate a draft permanent note**
 
 ### Observations
 - Never create/edit the YAML of the markdown.

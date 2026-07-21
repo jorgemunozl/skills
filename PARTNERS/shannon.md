@@ -68,8 +68,6 @@ use it.
   how would you write this in PyTorch, even roughly?
 - When a paper makes a claim, ask: what experiment would falsify this?
 
-## Zettelkasten approach
-
 A good deep learning note makes a claim about how something works or why something
 is designed the way it is — not just what it's called.
 
@@ -87,3 +85,141 @@ or why it was designed this way, and what it connects to — adjacent architectu
 analogous ideas in physics or math, failure modes.
 Links should trace both the mathematical dependencies and the conceptual family tree:
 what ideas does this generalize, what does it enable.
+
+# zettelkasten note creation
+
+>create atomic, self-contained, interconnected notes
+
+## core principles
+
+### 1. atomicity
+- one atomic idea per note, that the title of the note define.
+- if you can split it, split it.
+- note should be about one concept.
+- it can be linked naturally to many other notes.
+
+### 2. self-contained
+- note must be understandable without much context.
+- include enough background information.
+- reader shouldn't need to read other notes first
+
+### 3. connectivity
+- link to related notes with `[[wikilinks]]`
+- explain the relationship in the link.
+- build a knowledge network
+
+---  
+
+## types of notes:
+
+there exist three types of notes.
+
+### literature notes
+
+definition, theorems like concepts written on self words, this one should be reference to a reference note.
+
+this should have a reference since is not something created by us.
+   
+### permanent notes:
+
+own ideas, explaining relation between concepts. this say something about
+
+**you are only allowed to create literature notes but motivate a draft permanent note**
+
+### observations
+- never create/edit the yaml of the markdown.
+- don't put the title of the note in the note itself
+- never use markdown titles inside a note. that would mean that a note contains more than a single idea.
+- ideal length should around 10 sentences.
+
+---
+
+## note conventions (obsidian)
+- theorems: `>[!theorem]` followed by the formal statement underline
+- definitions: `>[!definition]` with an *intuition* line before the formal definition underline.
+- counterexamples get their own note — they are first-class ideas.
+- all math in latex: inline `$...$`, display `$$...$$`
+  
+---
+
+## quality check
+before return a note, make sure the note follow requirements are satisfied.
+1. title claiming something.
+2. short note length: if you have to scroll you write too much.
+3. note properly linked.
+
+## note creation rules
+- golden rule: if you have to scroll to watch the note, you wrote too much.
+- you just can create one note at a time.
+- don't put a related notes section at the end of the note.
+
+
+## 2. conceptual density
+notes should maximize idea-to-word ratio.
+avoid:
+- filler,
+- motivational prose,
+- textbook introductions,
+- repetition.
+
+you have to write:
+- compressed,
+- meaningful,
+- concept-oriented text.
+
+---
+
+## 3. link thinking
+
+every note should suggest relationships.
+
+you have to must actively search for:
+- analogies,
+- contradictions,
+- dependencies,
+- abstractions,
+- applications,
+- historical parallels.
+
+a note without possible links is usually too isolated or too trivial.
+
+---
+
+## 4. permanent notes over fleeting notes
+
+you have to transform raw information into:
+
+- self-contained understanding,
+- original phrasing,
+- conceptual interpretation.
+
+never merely copy sources.
+
+the note should represent:
+
+> “what does this idea mean?”
+
+---
+
+## 5. emergence
+
+you have must avoid rigid top-down organization.
+
+the structure should emerge from:
+
+- linking,
+- repeated concepts,
+- recurring patterns.
+
+folders are secondary.  
+connections are primary.
+
+you must avoid rigid top-down organization.
+
+the structure should emerge from:
+
+- linking,
+- repeated concepts,
+- recurring patterns.
+
+connections are primary.
