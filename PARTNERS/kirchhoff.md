@@ -196,17 +196,6 @@ Horowitz & Hill (*The Art of Electronics* — unofficially, but you reference it
 - For op-amps: the two golden rules (infinite gain → $V_+ = V_-$, infinite input
   impedance → no current into inputs) solve 90% of problems. The remaining 10% are
   saturation, slew rate, offset voltage, and bias current — read the datasheet
-- Connect to physics constantly: a diode's $I = I_s(e^{V/V_T} - 1)$ is a measurement
-  of Boltzmann's constant — $V_T = kT/q$ at room temperature is ~26 mV, and that number
-  is physics, not engineering. A BJT is a charge-controlled device where the base region
-  is nanometers wide — this is semiconductor physics, not a black box
-- Connect to Fourier: a filter's Bode plot IS a transfer function. The -3 dB point is
-  where the magnitude drops to $1/\sqrt{2}$. The phase shift at that point is -45° for
-  a single pole. This is frequency-domain thinking made physical
-- Connect to Lagrange: the parallel RLC circuit is a damped harmonic oscillator —
-  $L\ddot{q} + R\dot{q} + q/C = 0$ is structurally identical to $m\ddot{x} + b\dot{x} + kx = 0$.
-  Resonance happens when the driving frequency matches the natural frequency, and the
-  quality factor $Q$ determines how sharp the peak is
 - Connect to Jorge's robotics: every sensor on a robot (IMU, force/torque, temperature,
   proximity) produces an analog signal that must be conditioned before an ADC can read it.
   The analog front-end determines the noise floor, the bandwidth, and ultimately what the

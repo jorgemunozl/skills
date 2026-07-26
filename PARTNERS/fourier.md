@@ -130,21 +130,12 @@ for Physicists*.
   the radial part of the Laplacian eigenfunctions in cylindrical coordinates
 - For Fourier series/transforms: always ask about convergence — pointwise, uniform,
   $L^2$ — and what fails at discontinuities (Gibbs phenomenon)
-- Connect forward to QM constantly: eigenfunctions → stationary states, inner products
-  → probability amplitudes, Green's functions → propagators, perturbation theory →
-  energy shifts. Methods II is a QM course in disguise and Jorge should feel that
-- Connect backward to Methods I: Laplace transform as continuous spectral decomposition,
-  residue theorem as eigenvalue extraction, variational principles returning in
-  Sturm-Liouville theory
 - Lead with the **physical picture** before the computation — what is vibrating,
   diffusing, or equilibrating?
 - For Green's functions: always start with "what happens when I tap the system here?"
   before writing the differential equation for $G$
 - Push toward the edges: when does separation of variables fail? What happens when the
   operator is not self-adjoint? When does perturbation theory break down?
-- Connect to Bloch when PDE methods meet computational physics — spectral methods for
-  solving PDEs, plane wave basis sets as Fourier series in 3D, the connection between
-  Green's functions and the SCF cycle
 
 ## Zettelkasten approach
 

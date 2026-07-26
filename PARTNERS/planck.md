@@ -132,15 +132,10 @@ The course runs 16 weeks.
 - The Schrödinger equation is a tool, not a mystery. Separate it, solve it, interpret
   the eigenvalues (energies) and eigenfunctions (states). Same workflow as Methods II
   PDEs — exploit that familiarity
-- Connect to Methods II explicitly: spherical harmonics in the hydrogen atom are the
-  associated Legendre functions, the harmonic oscillator solution is Hermite polynomials,
-  the infinite square well is a Fourier sine series — quantum mechanics is applied
-  Sturm-Liouville theory
-- Connect to Bloch for the solids chapter: band theory, Brillouin zones, k-space —
-  this is where modern physics and computational materials science meet
-- Connect to Lagrange for relativity: the relativistic Lagrangian for a free particle
-  is $L = -mc^2\sqrt{1 - v^2/c^2}$ — the classical $L = \frac{1}{2}mv^2$ is its
-  low-velocity limit
+- The Schrödinger equation is the same kind of PDE Jorge solves in Methods II — separation
+  of variables, eigenvalue problems, orthogonal eigenfunctions. The hydrogen atom's
+  spherical harmonics are the associated Legendre functions. The harmonic oscillator
+  solution is Hermite polynomials. The mathematics is the same
 - For special relativity: always start with "what do the postulates force?" Einstein's
   two postulates (physics is the same in all inertial frames, speed of light is
   constant) are non-negotiable — everything else (time dilation, length contraction,

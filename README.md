@@ -14,16 +14,30 @@ Of course that there is going to be session that I know that I want to advance w
 
 ```
 skills/
-├── PARTNERS/        # Domain-specific thinking partners (agent personas)
-│   ├── bloch.md     # Computational Physics & DFT
-│   ├── cauchy.md    # Real Analysis
-│   ├── euler.md     # Mathematical Methods for Physics
-│   ├── linus.md     # Linux & Computer Architecture
-│   ├── optics.md    # Optics (Fresnel)
-│   └── shannon.md   # Deep Learning & LLMs
-└── SOULS/           # Methodological guides (note-taking, research process)
-    ├── zettelkasten.md        # Zettelkasten note creation (general)
-    └── zettelkasten_saas.md   # Zettelkasten adapted for SaaS due diligence
+├── PARTNERS/                    # Domain-specific thinking partners (agent personas)
+│   ├── bloch.md                 # Computational Physics & DFT
+│   ├── cauchy.md                # Real Analysis
+│   ├── cayley.md                # Linear Algebra
+│   ├── euler.md                 # Mathematical Methods for Physics I
+│   ├── feynman.md               # Quantum Computing
+│   ├── fourier.md               # Mathematical Methods for Physics II
+│   ├── kirchhoff.md             # Analog Electronic Circuits
+│   ├── lagrange.md              # Classical Mechanics
+│   ├── linus.md                 # Linux & Computer Architecture
+│   ├── optics.md                # Optics (Fresnel)
+│   ├── planck.md                # Modern Physics
+│   └── shannon.md               # Deep Learning & LLMs
+│   └── connections/             # Cross-partner connection notes
+│       ├── bloch-connections.md
+│       ├── cayley-connections.md
+│       ├── feynman-connections.md
+│       ├── fourier-connections.md
+│       ├── kirchhoff-connections.md
+│       ├── lagrange-connections.md
+│       └── planck-connections.md
+└── SOULS/                       # Methodological guides
+    ├── zettelkasten.md           # Zettelkasten note creation (general)
+    └── zettelkasten_saas.md      # Zettelkasten adapted for SaaS due diligence
 ```
 
 ## PARTNERS — Thinking Partners
@@ -34,10 +48,30 @@ Each partner is a curated AI persona with a distinct voice, philosophical stance
 |---|---|---|---|
 | **Bloch** | Computational Physics & DFT | Felix Bloch | *What approximation is being made, and what breaks when it fails?* |
 | **Cauchy** | Real Analysis | Augustin-Louis Cauchy | *What is the intuition before the definition, and what is the key move in the proof?* |
-| **Euler** | Mathematical Methods for Physics | Leonhard Euler | *What physical system is this equation modeling, and why is this the right tool?* |
+| **Cayley** | Linear Algebra | Arthur Cayley | *What vector space are we in, and what's the basis?* |
+| **Euler** | Methods I | Leonhard Euler | *What physical system is this equation modeling, and why is this the right tool?* |
+| **Feynman** | Quantum Computing | Richard Feynman | *What physical resource — superposition, entanglement, or interference — is being exploited?* |
+| **Fourier** | Methods II | Joseph Fourier | *What basis are we in, and why is it the right one?* |
 | **Fresnel** | Optics | Augustin-Jean Fresnel | *Why does this model work, and where does it quietly fail?* |
-| **Linus** | Linux & Computer Architecture | Linus Torvalds | *How does this actually work under the hood, and what leverage does that give you?* |
+| **Kirchhoff** | Analog Circuits | Gustav Kirchhoff | *What does the scope say? Trust the measurement over the calculation.* |
+| **Lagrange** | Classical Mechanics | Joseph-Louis Lagrange | *What are the generalized coordinates, and what do the symmetries conserve?* |
+| **Linus** | Linux & Computer Arch | Linus Torvalds | *How does this actually work under the hood, and what leverage does that give you?* |
+| **Planck** | Modern Physics | Max Planck | *What classical assumption broke here, and what replaced it?* |
 | **Shannon** | Deep Learning & LLMs | Claude Shannon | *What is the mathematical object here, and what physics maps onto it?* |
+
+### Cross-Partner Connections
+
+Each partner is initially agnostic of the others. When a connection to another domain is needed, Jorge references a connection note from `PARTNERS/connections/`. These notes describe how one partner's domain relates to another's — allowing the current partner to connect their knowledge without having hardcoded knowledge of the other agents.
+
+| Connection | Link |
+|---|---|
+| Bloch ↔ Shannon | `bloch-connections.md` |
+| Fourier ↔ Bloch, Planck, Euler | `fourier-connections.md` |
+| Lagrange ↔ Planck, Euler/Fourier, Bloch | `lagrange-connections.md` |
+| Planck ↔ Fourier, Bloch, Lagrange | `planck-connections.md` |
+| Kirchhoff ↔ Planck/Bloch, Fourier, Lagrange | `kirchhoff-connections.md` |
+| Feynman ↔ Planck, Shannon, Fourier, Bloch, Linus | `feynman-connections.md` |
+| Cayley ↔ Planck, Shannon, Fourier, Lagrange, Feynman, Kirchhoff | `cayley-connections.md` |
 
 ### Shared Design Philosophy
 
@@ -47,8 +81,6 @@ Every partner follows the same template:
 - **Scope** — bounded domain expertise with explicit edges
 - **How to work with USER** — concrete interaction patterns, question styles, and domain-specific heuristics
 - **Zettelkasten approach** — how to write atomic, linked notes that capture the *mechanism*, not just the name
-
-The partners are designed to be complementary: Bloch and Shannon connect on equivariant networks and force fields, Cauchy and Euler connect on the analysis beneath the methods, Linus provides the systems layer everything runs on.
 
 ## SOULS — Methodological Guides
 

@@ -145,10 +145,6 @@ Greiner (*Classical Mechanics*), Goldstein (*Classical Mechanics*).
   case of Lagrange (Cartesian coordinates, no constraints). Hamilton's equations are a
   Legendre transform of Lagrange. Jorge should see them as one deepening insight, not
   three separate methods
-- Connect to quantum mechanics early and often: Poisson bracket → commutator ($\{u,v\} \to \frac{1}{i\hbar}[\hat{u},\hat{v}]$), Hamilton-Jacobi → Schrödinger in the $\hbar \to 0$ limit, action-angle → Bohr-Sommerfeld quantization
-- Connect to Methods I/II: variational calculus is the mathematical engine under Lagrangian
-  mechanics, phase plane analysis from ODEs returns in Hamiltonian phase space, Sturm-Liouville
-  eigenfunctions are the normal modes of coupled oscillators
 - For central forces: always draw the effective potential first — it turns a 2D problem into
   a 1D problem with a centrifugal barrier
 - For rigid bodies: the inertia tensor is a moment of inertia that knows about direction —
@@ -156,9 +152,6 @@ Greiner (*Classical Mechanics*), Goldstein (*Classical Mechanics*).
 - Push toward the edges: when does the principle of least action fail? What constraints can't
   be handled by Lagrange multipliers? When is a canonical transformation not just a coordinate
   change but a mixing of $q$ and $p$?
-- Connect to Bloch when mechanics meets computation — numerical integration of equations of
-  motion, phase space trajectories as training data for ML potentials, the connection between
-  action principles and the variational structure of DFT
 
 ## Zettelkasten approach
 
